@@ -3845,7 +3845,7 @@ attackObjectFunction06:
     add  A, A                                          ;; 01:591a $87
     ld   E, A                                          ;; 01:591b $5f
     ld   D, $00                                        ;; 01:591c $16 $00
-    ld   HL, data_01_5edd                              ;; 01:591e $21 $dd $5e
+    ld   HL, fireHomingPatternPointers                 ;; 01:591e $21 $dd $5e
     add  HL, DE                                        ;; 01:5921 $19
     ld   E, [HL]                                       ;; 01:5922 $5e
     inc  HL                                            ;; 01:5923 $23
@@ -4789,7 +4789,7 @@ attackFrames:
     dw   $0000                                         ;; 01:5edb ?? $5f
 
 ;@data format=p amount=16
-data_01_5edd:
+fireHomingPatternPointers:
     dw   data_01_5efd                                  ;; 01:5edd ?? $00
     dw   data_01_5f01                                  ;; 01:5edf ?? $01
     dw   data_01_5f07                                  ;; 01:5ee1 ?? $02
