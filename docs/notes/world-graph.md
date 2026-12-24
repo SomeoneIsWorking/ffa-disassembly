@@ -74,7 +74,8 @@ are over all encoding-1 rooms.
 `sOPEN_*_DOOR` (`$E0`/`$E2`/`$E4`/`$E6`, `openDoor` `00:235b`) and `sCLOSE_*` (`$E1`/`$E3`/`$E5`/`$E7`,
 `closeDoor` `00:22fe`) rewrite `wDoorStates`; door cells come from `doorMetatileLocation` `00:221d`
 (S (4,7)(5,7), N, W, E). On encoding-0 maps both return early, so they do nothing there. The invisible
-`NPC_INV_OPEN_{NORTH,SOUTH,EAST,WEST}` NPCs open a door when their room's enemies are defeated.
+`NPC_INV_OPEN_{NORTH,SOUTH,EAST,WEST}` NPCs are the keepers of secret walls:
+no sword hurts them, a Mattock or the Morning Star kills them, and their death script (`01FA`-`01FD`) opens the door.
 
 ### Generic interiors and the location index
 
